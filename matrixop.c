@@ -6,6 +6,8 @@ void MTranspose(float* matrixA, float* result)
         for (j = 0; j < 3; j++) {
             result[j * 3 + i] = matrixA[i * 3 + j];
         }
+    }
+}
 void MAdd(float* matrixA, float* matrixB, float* result)
 {
     int i = 0;
