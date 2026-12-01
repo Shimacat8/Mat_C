@@ -1,4 +1,5 @@
 #include"matrixop.h"
+#include<stdio.h>
 void MTranspose(float* matrixA, float* result)
 {
     int i, j;
