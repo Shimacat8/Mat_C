@@ -84,3 +84,15 @@ void MInverse3x3(float* matrixA, float* result)
     }
 }
 
+
+void MPseudoInverse3x3(float* matrixA, float* result)
+{
+    /* A+ = (A^T A)^-1 A^T */
+    float At[9];
+    float AtA[9];
+    float AtAinv[9] = { 0 };
+    MTranspose(matrixA, At);
+    MMultiply(At, matrixA, AtA);
+    MInverse3x3(AtA, AtAinv);
+    MMultiply(AtAinv, At, result);
+}
